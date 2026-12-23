@@ -1,5 +1,5 @@
-PyYAML
-tqdm
-geoip2
-pycryptodomex
-fofa-hack
+PyYAML==6.0.5
+tqdm==4.70.2
+geoip2==5.4.0
+pycryptodomex==3.24.2
+fofa-hack==2.5.2

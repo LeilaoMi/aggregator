@@ -1,0 +1,6 @@
+# CI 冒烟清单：与 requirements.txt 同版本，去掉只有 sdist 的 fofa-hack（冒烟不导入它），
+# 使 pip --only-binary :all: 可用。改版本时两处同步。
+PyYAML==6.0.5
+tqdm==4.70.2
+geoip2==5.4.0
+pycryptodomex==3.24.2
